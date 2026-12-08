@@ -1,0 +1,18 @@
+# 🚀 RappiPlus Project: From Data to Business Decisions
+
+**Overview:** End-to-end data analytics portfolio project evaluating the commercial, operational, and product performance of **RappiPlus** across Argentina, Colombia, and Mexico. Combining order data, product catalog costs, marketing spend, SQL product events, cohort activity, and a checkout A/B experiment, this workflow uses **Python**, **SQL**, and **Business Intelligence** to turn raw metrics into clear business recommendations.
+
+---
+
+## 🎯 Project Scope & Deliverables
+
+* **Focus Areas:** Data quality auditing, gross and net profitability, conversion funnel analysis, weekly cohort retention, and statistical hypothesis testing for product experiments.
+* **Deliverables:** Data cleaning and analysis notebook, SQL queries, cleaned datasets (`orders_clean.csv`, `catalog_clean.csv`, `marketing_clean.csv`), and aggregated metrics ready for a BI dashboard.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Languages:** Python 3, SQL (PostgreSQL)
+* **Python Libraries:** `pandas`, `numpy`, `SQLAlchemy`, `statsmodels`
+* **BI & Reporting:** Power BI / Tableau / Google Sheets (built on cleaned datasets and summary tables)
